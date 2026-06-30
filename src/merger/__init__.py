@@ -19,6 +19,7 @@ from .merge_strategy import (
 from .strategy_registry import StrategyRegistry
 from .confidence_engine import ConfidenceCalculator
 from .candidate_merger import CandidateMerger
+from ..models import ConfidenceRecord
 
 __all__ = [
     "MergeStrategy",
@@ -29,5 +30,6 @@ __all__ = [
     "CompositeStrategy",
     "StrategyRegistry",
     "ConfidenceCalculator",
+    "ConfidenceRecord",
     "CandidateMerger",
 ]
