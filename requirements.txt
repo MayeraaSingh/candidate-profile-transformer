@@ -1,0 +1,10 @@
+pandas
+pdfplumber
+pydantic
+phonenumbers
+python-dateutil
+rapidfuzz
+pycountry
+rich
+jsonschema
+pytest
