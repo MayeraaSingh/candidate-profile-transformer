@@ -1,0 +1,166 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Candidate Standard",
+  "description": "Standard candidate profile with complete professional information",
+  "type": "object",
+  "required": ["candidate_id", "name", "contact"],
+  "properties": {
+    "candidate_id": {
+      "type": "string",
+      "description": "Unique candidate identifier"
+    },
+    "name": {
+      "type": "object",
+      "required": ["first", "last", "full"],
+      "properties": {
+        "first": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "last": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "full": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "additionalProperties": false
+    },
+    "contact": {
+      "type": "object",
+      "required": ["email"],
+      "properties": {
+        "email": {
+          "type": ["string", "null"],
+          "format": "email"
+        },
+        "phone": {
+          "type": ["string", "null"]
+        },
+        "linkedin": {
+          "type": ["string", "null"]
+        },
+        "github": {
+          "type": ["string", "null"]
+        },
+        "website": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "professional": {
+      "type": "object",
+      "properties": {
+        "headline": {
+          "type": ["string", "null"],
+          "maxLength": 500
+        },
+        "location": {
+          "type": ["string", "null"],
+          "maxLength": 200
+        },
+        "summary": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "proficiency": {
+            "type": ["string", "null"],
+            "enum": ["beginner", "intermediate", "advanced", "expert", null]
+          },
+          "years": {
+            "type": ["number", "null"]
+          },
+          "endorsements": {
+            "type": ["integer", "null"],
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "experience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["company", "title"],
+        "properties": {
+          "company": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "location": {
+            "type": ["string", "null"]
+          },
+          "is_current": {
+            "type": ["boolean", "null"]
+          },
+          "duration_months": {
+            "type": ["integer", "null"],
+            "minimum": 0
+          },
+          "description": {
+            "type": ["string", "null"]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["institution", "degree"],
+        "properties": {
+          "institution": {
+            "type": "string"
+          },
+          "degree": {
+            "type": "string"
+          },
+          "field": {
+            "type": ["string", "null"]
+          },
+          "gpa": {
+            "type": ["number", "null"]
+          },
+          "is_current": {
+            "type": ["boolean", "null"]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "created_at": {
+          "type": ["string", "null"]
+        },
+        "processed_at": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
