@@ -1,0 +1,89 @@
+{
+  "linkedin_profiles": [
+    {
+      "source": "linkedin_profile_johndoe",
+      "first_name": "John",
+      "last_name": "Doe",
+      "headline": "Sr. Software Engineer @ TechCorp",
+      "location": "San Francisco Bay Area",
+      "email": "john.doe@linkedin.com",
+      "phone": null,
+      "skills": ["Python", "JavaScript", "AWS", "System Design"],
+      "endorsements": {
+        "Python": 47,
+        "AWS": 32,
+        "JavaScript": 28
+      },
+      "experience": [
+        {
+          "company": "TechCorp",
+          "title": "Senior Software Engineer",
+          "start_date": "2022-01",
+          "end_date": null,
+          "duration_months": 30
+        },
+        {
+          "company": "DevSystems Inc",
+          "title": "Software Engineer",
+          "start_date": "2019-06",
+          "end_date": "2021-12",
+          "duration_months": 30
+        }
+      ],
+      "education": [
+        {
+          "institution": "UC Berkeley",
+          "degree": "BS",
+          "field": "Computer Science",
+          "end_date": "2015"
+        }
+      ]
+    },
+    {
+      "source": "linkedin_profile_sarah",
+      "first_name": "Sarah",
+      "last_name": "Johnson",
+      "headline": "Product Manager at TechVentures",
+      "location": "New York, NY",
+      "email": "sarah.j.johnson@linkedin.com",
+      "phone": null,
+      "skills": ["Product Management", "Analytics", "Roadmap Planning", "Leadership"],
+      "endorsements": {
+        "Product Management": 89,
+        "Analytics": 54
+      },
+      "experience": [
+        {
+          "company": "TechVentures",
+          "title": "Senior Product Manager",
+          "start_date": "2021-03",
+          "end_date": null,
+          "duration_months": 39
+        }
+      ]
+    },
+    {
+      "source": "linkedin_profile_michael",
+      "first_name": "Michael",
+      "last_name": "Chen",
+      "headline": "Full Stack Software Engineer",
+      "location": "Seattle, WA",
+      "email": "mchen.dev@linkedin.com",
+      "phone": null,
+      "skills": ["React", "Node.js", "JavaScript", "MongoDB", "Git"],
+      "endorsements": {
+        "React": 156,
+        "Node.js": 98
+      },
+      "experience": [
+        {
+          "company": "StartupXYZ",
+          "title": "Lead Frontend Engineer",
+          "start_date": "2021-07",
+          "end_date": null,
+          "duration_months": 35
+        }
+      ]
+    }
+  ]
+}

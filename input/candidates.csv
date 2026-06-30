@@ -1,0 +1,6 @@
+first_name,last_name,email,phone,headline,location,skills,years_experience
+John,Doe,john.doe@techcorp.com,(202) 555-0173,Senior Software Engineer,San Francisco CA,Python;Java;JavaScript;AWS,8
+Sarah,Johnson,sarah.j@emailpro.com,+1-415-555-0142,Product Manager,New York NY,Product Strategy;Roadmapping;Analytics,6
+Michael,Chen,m.chen@devstudio.io,415-555-0198,Full Stack Developer,Seattle WA,React;Node.js;PostgreSQL;Docker,5
+Emily,Martinez,emily.martinez@design.com,(512) 555-0199,UX Designer,Austin TX,Figma;Prototyping;User Research;CSS,4
+Robert,Williams,bob.williams@company.org,+1-617-555-0182,DevOps Engineer,Boston MA,Kubernetes;Terraform;AWS;Python,7

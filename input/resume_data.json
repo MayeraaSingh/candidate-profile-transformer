@@ -1,0 +1,98 @@
+{
+  "candidates": [
+    {
+      "source": "resume_john_doe.pdf",
+      "extraction_method": "pdfplumber",
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "john.doe@example.com",
+      "phone": "+1 (202) 555-0173",
+      "headline": "Senior Software Engineer - Cloud Infrastructure",
+      "location": "San Francisco, CA",
+      "summary": "9+ years of experience in backend and cloud architecture",
+      "skills": ["Python", "Java", "Go", "AWS", "GCP", "Kubernetes"],
+      "experience": [
+        {
+          "company": "TechCorp",
+          "title": "Senior Engineer",
+          "start_date": "2022-01",
+          "end_date": null,
+          "description": "Led cloud migration initiatives"
+        },
+        {
+          "company": "DevSystems",
+          "title": "Backend Engineer",
+          "start_date": "2019-06",
+          "end_date": "2021-12",
+          "description": "Built microservices"
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of California",
+          "degree": "Bachelor of Science",
+          "field": "Computer Science",
+          "graduation_year": 2015
+        }
+      ],
+      "linkedin_url": "https://linkedin.com/in/johndoe",
+      "github_url": "https://github.com/johndoe"
+    },
+    {
+      "source": "resume_sarah_johnson.pdf",
+      "extraction_method": "pdfplumber",
+      "first_name": "Sarah",
+      "last_name": "Johnson",
+      "email": "sarah.johnson@email.com",
+      "phone": "415-555-0142",
+      "headline": "Senior Product Manager",
+      "location": "New York, NY 10001",
+      "summary": "7 years driving product strategy at scale",
+      "skills": ["Product Strategy", "Data Analytics", "OKRs", "Roadmapping", "SQL"],
+      "experience": [
+        {
+          "company": "TechVentures",
+          "title": "Senior Product Manager",
+          "start_date": "2021-03",
+          "end_date": null,
+          "description": "Managed team of 3 PMs, $50M revenue"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "MBA",
+          "field": "Business Administration",
+          "graduation_year": 2019
+        }
+      ]
+    },
+    {
+      "source": "resume_michael_chen.pdf",
+      "extraction_method": "pdfplumber",
+      "first_name": "Michael",
+      "last_name": "Chen",
+      "email": "michael.chen@dev.io",
+      "phone": "(415) 555-0198",
+      "headline": "Full Stack Engineer",
+      "location": "Seattle, Washington",
+      "skills": ["React", "TypeScript", "Node.js", "MongoDB", "Docker", "AWS"],
+      "experience": [
+        {
+          "company": "StartupXYZ",
+          "title": "Lead Frontend Engineer",
+          "start_date": "2021-07",
+          "end_date": null
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Washington",
+          "degree": "B.S.",
+          "field": "Computer Science",
+          "graduation_year": 2018
+        }
+      ]
+    }
+  ]
+}
