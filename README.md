@@ -16,34 +16,6 @@ The Candidate Data Transformation Engine transforms fragmented candidate data fr
 - **Extensible Architecture**: Plugin-based parsers, normalizers, and strategies—add new ones without modifying core code
 - **Production-Ready**: Comprehensive error handling, logging, type safety (Pydantic v2), and testing
 
-## Architecture
-
-```
-INPUT SOURCES (CSV, PDF, JSON)
-         ↓
-    [PARSING LAYER]
-   (CSVParser, ResumeParser, plugins)
-         ↓
-[CandidateFragment] (single-source truth)
-         ↓
-[NORMALIZATION LAYER]
-(EmailNormalizer, PhoneNormalizer, DateNormalizer, etc.)
-         ↓
-[MERGER LAYER]
-(SourcePriorityStrategy, AgreementStrategy, etc.)
-         ↓
-[CanonicalCandidate] (merged, unified profile)
-         ↓
-[PROJECTION LAYER]
-(MinimalProjector, StandardProjector, DetailedProjector, FlatProjector)
-         ↓
-[OUTPUT SCHEMAS] (candidate_minimal_v1, candidate_standard_v1, etc.)
-         ↓
-[VALIDATION LAYER]
-(JSON Schema validation)
-         ↓
-OUTPUT FILES (JSON)
-```
 
 ## Features
 

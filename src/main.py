@@ -30,6 +30,7 @@ from src.parsers import (
     ParserRegistry,
     CSVParser,
     ResumeParser,
+    PlainTextParser,
 )
 from src.normalizers import NormalizerRegistry
 from src.merger import (
@@ -117,6 +118,7 @@ class PipelineOrchestrator:
         self.parser_registry = ParserRegistry()
         self.parser_registry.register("csv", CSVParser)
         self.parser_registry.register("pdf", ResumeParser)
+        self.parser_registry.register("txt", PlainTextParser)
         logger.info(f"Registered parsers: {self.parser_registry.list_supported_formats()}")
 
     def _init_normalizers(self):
@@ -294,7 +296,7 @@ class PipelineOrchestrator:
         for projection_name, candidates in results.items():
             output_file = self.output_dir / f"candidates_{projection_name}.json"
             try:
-                with open(output_file, "w") as f:
+                with open(output_file, "w", encoding="utf-8") as f:
                     json.dump(candidates, f, indent=2, default=str)
                 logger.info(f"Wrote {len(candidates)} candidates to {output_file}")
             except Exception as e:
@@ -348,6 +350,13 @@ class PipelineOrchestrator:
 
 def main():
     """Main entry point."""
+    # Force UTF-8 output on Windows so rich/logging don't crash on
+    # non-ASCII characters extracted from PDFs
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
     parser = argparse.ArgumentParser(
         description="Transform candidate data from multiple sources into a unified profile",
         formatter_class=argparse.RawDescriptionHelpFormatter,

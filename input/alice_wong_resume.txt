@@ -1,0 +1,47 @@
+Alice Wong
+Data Engineer & ML Practitioner
+alice.wong@datacraft.io | (650) 555-0211 | San Francisco, CA
+LinkedIn: https://www.linkedin.com/in/alicewong-data
+GitHub:   https://github.com/alice-wong
+
+SUMMARY
+Results-driven Data Engineer with 6+ years building end-to-end data pipelines,
+feature stores, and ML infrastructure at scale. Passionate about turning raw,
+messy data into reliable, production-grade systems. Experienced with both
+batch and streaming architectures.
+
+SKILLS
+Python, SQL, Apache Spark, Kafka, Airflow, dbt, Snowflake,
+BigQuery, AWS (S3, Glue, Lambda, EMR), GCP, Terraform,
+Docker, Kubernetes, Databricks, MLflow, scikit-learn, pandas,
+PySpark, Git, Prefect
+
+EXPERIENCE
+
+Senior Data Engineer @ DataCraft Inc.
+June 2021 – Present
+- Designed and maintained petabyte-scale data lake on AWS S3 + Glue
+- Reduced pipeline SLA breach rate from 12% to 0.3% via SLA monitoring
+- Led migration from legacy ETL to dbt + Airflow orchestration
+
+Data Engineer at Lyft (Contract)
+March 2020 – May 2021
+- Built real-time feature pipelines using Kafka + Spark Structured Streaming
+- Collaborated with ML teams to onboard 5 new models to the feature store
+- Improved data freshness from T+4h to T+15min for key rider features
+
+Junior Data Analyst – HealthMetrics Corp
+July 2018 – February 2020
+- Developed SQL dashboards in Looker for executive reporting
+- Automated monthly reconciliation reports (saved 40 hrs/month)
+- Migrated 3 legacy Access databases to PostgreSQL
+
+EDUCATION
+
+M.S. in Computer Science — Data Systems
+Stanford University
+2018
+
+B.S. in Statistics
+University of California, Berkeley
+2016
